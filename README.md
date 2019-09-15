@@ -1,2 +1,2 @@
-# mvc-app
-extendable mvc application 
+# Simple-mvc-app
+sample project structure for spring mvc application
